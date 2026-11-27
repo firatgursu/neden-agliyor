@@ -1,0 +1,103 @@
+{
+ "source": "Donate-a-Cry corpus (cleaned, 8 kHz)",
+ "personal_features": [
+  "f0_med",
+  "f0_p90",
+  "f0_range_st",
+  "voiced_frac",
+  "unit_dur_mean",
+  "pause_mean",
+  "rhythm",
+  "centroid",
+  "flatness",
+  "slope_mean",
+  "db_std",
+  "harm"
+ ],
+ "ref": {
+  "centroid": {
+   "mean": 6.95818,
+   "sd": 0.38118,
+   "log": true,
+   "cap": null
+  },
+  "db_std": {
+   "mean": 7.2883,
+   "sd": 2.41705,
+   "log": false,
+   "cap": null
+  },
+  "f0_med": {
+   "mean": 6.05871,
+   "sd": 0.20582,
+   "log": true,
+   "cap": null
+  },
+  "f0_p90": {
+   "mean": 6.4512,
+   "sd": 0.37066,
+   "log": true,
+   "cap": null
+  },
+  "f0_range_st": {
+   "mean": 12.53764,
+   "sd": 6.48776,
+   "log": false,
+   "cap": null
+  },
+  "flatness": {
+   "mean": -3.38495,
+   "sd": 0.88889,
+   "log": true,
+   "cap": null
+  },
+  "harm": {
+   "mean": 0.7586,
+   "sd": 0.11451,
+   "log": false,
+   "cap": null
+  },
+  "pause_mean": {
+   "mean": 0.48905,
+   "sd": 0.3632,
+   "log": false,
+   "cap": 2.0
+  },
+  "rhythm": {
+   "mean": 0.31663,
+   "sd": 0.1447,
+   "log": false,
+   "cap": null
+  },
+  "slope_mean": {
+   "mean": 0.35063,
+   "sd": 12.88121,
+   "log": false,
+   "cap": null
+  },
+  "unit_dur_mean": {
+   "mean": -0.09034,
+   "sd": 0.56796,
+   "log": true,
+   "cap": null
+  },
+  "voiced_frac": {
+   "mean": 0.47498,
+   "sd": 0.19128,
+   "log": false,
+   "cap": null
+  }
+ },
+ "flags": {
+  "pain_threshold": 2.327,
+  "fussy_threshold": 1.609
+ },
+ "evaluation": {
+  "n": 413,
+  "groups": 206,
+  "chance": 0.2,
+  "best_reason_model": "LR C=0.1 base",
+  "balanced_accuracy": 0.203,
+  "shuffle_baseline": 0.197
+ }
+}
